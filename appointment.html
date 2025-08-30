@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your appointment with HealthCare Plus - Professional healthcare services">
+    <meta name="keywords" content="appointment booking, healthcare appointment, doctor consultation, medical visit">
+    <title>Book Appointment - HealthCare Plus</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="appointment.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">HealthCare Plus</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home Page</a></li>
+                <li><a href="services.html">Our Services</a></li>
+                <li><a href="bmi-calculator.html">Calculate BMI</a></li>
+                <li><a href="appointment.html">Book Appointment</a></li>
+                <li><a href="about.html">Who We Are</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Book Your Appointment</h1>
+        </section>
+
+        <section class="appointment-form">
+            <div class="container">
+                <form id="appointmentForm">
+                    <div class="form-header">
+                        <h2>Schedule Your Visit</h2>
+                        <p>Fill out the form below to book your appointment with our healthcare professionals</p>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="preferredDate">Preferred Date</label>
+                            <input type="date" id="preferredDate" name="preferredDate" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group optional">
+                        <label for="message">Additional Message</label>
+                        <textarea id="message" name="message" placeholder="Please describe your symptoms or reason for visit (optional)"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Book Appointment</button>
+                </form>
+
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 HealthCare Plus. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
